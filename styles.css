@@ -115,3 +115,6 @@ header {
   align-items: center;
 }
 
+.header__img--wrapper {
+  padding: 20ox;
+}
